@@ -6,12 +6,8 @@ description: Mobile repair services in Chennai - We have moved!
 author: Quick IC Fix Technologies
 lang: en
 
-# GitHub Pages settings
-remote_theme: jekyll/minima
-
 # Build settings
 markdown: kramdown
-theme: minima
 
 # Exclude files from GitHub Pages build
 exclude:
@@ -24,4 +20,4 @@ exclude:
 
 # URL configuration (update if custom domain is needed)
 # baseurl: ""
-# url: "https://quickicfix.github.io"
+# url: "https://quickicfix.in"
