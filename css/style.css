@@ -31,7 +31,7 @@ html, body {
 
 .letterhead {
     background: #ffffff;
-    padding: 3rem 2rem;
+    padding: 2rem 2rem;
     border-bottom: 1px solid #e0e0e0;
     box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
 }
@@ -40,9 +40,9 @@ html, body {
     max-width: 1200px;
     margin: 0 auto;
     display: grid;
-    grid-template-columns: 1fr 2fr;
+    grid-template-columns: 250px 1fr;
     gap: 2rem;
-    align-items: flex-start;
+    align-items: center;
     background: #ffffff;
 }
 
@@ -56,8 +56,8 @@ html, body {
 }
 
 .logo {
-    width: 450px;
-    height: 450px;
+    width: 200px;
+    height: 200px;
     object-fit: contain;
     background: transparent;
     padding: 0;
@@ -65,17 +65,17 @@ html, body {
 }
 
 .letterhead-right h1 {
-    font-size: 2.2rem;
+    font-size: 1.5rem;
     font-weight: 900;
     letter-spacing: 0.05em;
-    margin-bottom: 1.5rem;
+    margin-bottom: 1rem;
     color: var(--primary-black);
     line-height: 1.2;
 }
 
 .contact-info {
-    font-size: 1.5rem;
-    line-height: 1.9;
+    font-size: 1rem;
+    line-height: 1.6;
     color: var(--text-dark);
     font-weight: 500;
 }
@@ -120,7 +120,7 @@ html, body {
 }
 
 .bubble-image h2 {
-    font-size: 2.8rem;
+    font-size: 2rem;
     font-weight: 900;
     text-align: center;
     line-height: 1.3;
