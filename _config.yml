@@ -1,0 +1,27 @@
+# GitHub Pages Configuration
+# Quick IC Fix Presentation Website
+
+title: Quick IC Fix - New Location
+description: Mobile repair services in Chennai - We have moved!
+author: Quick IC Fix Technologies
+lang: en
+
+# GitHub Pages settings
+remote_theme: jekyll/minima
+
+# Build settings
+markdown: kramdown
+theme: minima
+
+# Exclude files from GitHub Pages build
+exclude:
+  - .gitignore
+  - README.md
+  - node_modules
+  - package.json
+  - package-lock.json
+  - GITHUB_PAGES_SETUP.md
+
+# URL configuration (update if custom domain is needed)
+# baseurl: ""
+# url: "https://quickicfix.github.io"

@@ -1,0 +1,497 @@
+/* ========================================
+   Quick IC Fix - Presentation Website
+   Responsive Design
+   ======================================== */
+
+:root {
+    --primary-black: #000000;
+    --secondary-black: #1a1a1a;
+    --light-gray: #f5f5f5;
+    --medium-gray: #cccccc;
+    --accent-orange: #ff6b35;
+    --text-dark: #333333;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html, body {
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen', 'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue', sans-serif;
+    line-height: 1.6;
+    color: var(--text-dark);
+    background-color: #ffffff;
+}
+
+/* ========================================
+   LETTERHEAD SECTION
+   ======================================== */
+
+.letterhead {
+    background: #ffffff;
+    padding: 3rem 2rem;
+    border-bottom: 1px solid #e0e0e0;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+}
+
+.letterhead-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: 1fr 2fr;
+    gap: 2rem;
+    align-items: flex-start;
+    background: #ffffff;
+}
+
+.logo-section {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: #ffffff;
+    padding: 0;
+    border-radius: 0;
+}
+
+.logo {
+    width: 450px;
+    height: 450px;
+    object-fit: contain;
+    background: transparent;
+    padding: 0;
+    border-radius: 0;
+}
+
+.letterhead-right h1 {
+    font-size: 2.2rem;
+    font-weight: 900;
+    letter-spacing: 0.05em;
+    margin-bottom: 1.5rem;
+    color: var(--primary-black);
+    line-height: 1.2;
+}
+
+.contact-info {
+    font-size: 1.5rem;
+    line-height: 1.9;
+    color: var(--text-dark);
+    font-weight: 500;
+}
+
+.contact-info strong {
+    font-weight: 600;
+}
+
+.letterhead-divider {
+    border: none;
+    border-top: 1px solid #e0e0e0;
+    margin: 1.5rem 0;
+}
+
+/* ========================================
+   MAIN CONTAINER
+   ======================================== */
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 1rem;
+}
+
+/* ========================================
+   ANNOUNCEMENT SECTION
+   ======================================== */
+
+.announcement {
+    text-align: center;
+    padding: 2rem 1rem;
+    background: transparent;
+    border-radius: 0;
+    margin: 2rem 0;
+}
+
+.bubble-image {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0;
+}
+
+.bubble-image h2 {
+    font-size: 2.8rem;
+    font-weight: 900;
+    text-align: center;
+    line-height: 1.3;
+    color: var(--primary-black);
+}
+
+/* ========================================
+   MOVED SECTION
+   ======================================== */
+
+.moved-section {
+    background: transparent;
+    padding: 1rem 0;
+    border-radius: 0;
+    margin: 2rem 0;
+    text-align: center;
+}
+
+.moved-graphic {
+    width: 100%;
+    max-width: 800px;
+    height: auto;
+    display: block;
+    margin: 0 auto;
+    border-radius: 15px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+/* ========================================
+   SERVICES SECTION (Simple List)
+   ======================================== */
+
+.services-section {
+    padding: 2rem 1rem;
+    text-align: center;
+}
+
+.services-section h3 {
+    font-size: 1.8rem;
+    margin-bottom: 1.5rem;
+    color: var(--primary-black);
+}
+
+.services-list {
+    list-style: none;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 1rem;
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.services-list li {
+    padding: 1rem;
+    background: var(--light-gray);
+    border-radius: 8px;
+    font-weight: 500;
+    color: var(--text-dark);
+    transition: all 0.3s ease;
+}
+
+.services-list li:hover {
+    background: var(--primary-black);
+    color: white;
+    transform: translateY(-2px);
+}
+
+/* ========================================
+   CTA SECTION
+   ======================================== */
+
+.cta-section {
+    background: var(--primary-black);
+    color: white;
+    padding: 3rem 2rem;
+    text-align: center;
+    border-radius: 10px;
+    margin: 3rem 0;
+}
+
+.cta-section h2 {
+    font-size: 2.5rem;
+    margin-bottom: 1rem;
+}
+
+.cta-section p {
+    font-size: 1.2rem;
+    margin-bottom: 2rem;
+    opacity: 0.95;
+}
+
+.cta-button {
+    display: inline-block;
+    background: var(--accent-orange);
+    color: white;
+    padding: 1rem 2.5rem;
+    border-radius: 50px;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 1.1rem;
+    transition: all 0.3s ease;
+    border: 2px solid var(--accent-orange);
+}
+
+.cta-button:hover {
+    background: white;
+    color: var(--accent-orange);
+    transform: translateY(-2px);
+    box-shadow: 0 6px 12px rgba(255, 107, 53, 0.3);
+}
+
+/* ========================================
+   FOOTER
+   ======================================== */
+
+.letterhead-footer {
+    background: var(--light-gray);
+    padding: 2rem;
+    text-align: center;
+    border-top: 1px solid #e0e0e0;
+    margin-top: 3rem;
+}
+
+.tagline {
+    font-style: italic;
+    color: var(--accent-orange);
+    font-size: 1.1rem;
+    margin: 1rem 0;
+    font-weight: 500;
+}
+
+.footer-info {
+    font-size: 0.9rem;
+    color: var(--text-dark);
+    line-height: 1.6;
+}
+
+/* ========================================
+   RESPONSIVE DESIGN - TABLET
+   ======================================== */
+
+@media (max-width: 1024px) {
+    .letterhead-container {
+        grid-template-columns: auto 1fr;
+        gap: 1.5rem;
+    }
+
+    .logo {
+        width: 250px;
+        height: 250px;
+    }
+
+    .letterhead-right h1 {
+        font-size: 1.8rem;
+    }
+
+    .contact-info {
+        font-size: 1.2rem;
+    }
+}
+
+/* ========================================
+   RESPONSIVE DESIGN - TABLET/SMALL
+   ======================================== */
+
+@media (max-width: 768px) {
+    .letterhead {
+        padding: 1.5rem;
+    }
+
+    .letterhead-container {
+        grid-template-columns: 1fr;
+        gap: 1rem;
+        text-align: center;
+    }
+
+    .letterhead-right h1 {
+        font-size: 1.3rem;
+    }
+
+    .contact-info {
+        font-size: 0.95rem;
+        line-height: 1.6;
+    }
+
+    .logo {
+        width: 200px;
+        height: 200px;
+    }
+
+    .bubble-image h2 {
+        font-size: 2rem;
+    }
+
+    .announcement {
+        padding: 1.5rem 1rem;
+        margin: 1rem 0;
+    }
+
+    .announcement-logo {
+        width: 150px;
+        height: 150px;
+    }
+
+    .bubble-image h2 {
+        font-size: 1.5rem;
+    }
+
+    .moved-title {
+        font-size: 1.8rem;
+    }
+
+    .move-content {
+        grid-template-columns: 1fr;
+    }
+
+    .moved-section {
+        padding: 1.5rem 1rem;
+        margin: 1rem 0;
+    }
+
+    .moved-graphic {
+        max-width: 100%;
+        margin: 0 auto;
+    }
+
+    .cta-section {
+        padding: 2rem 1rem;
+        margin: 2rem 0;
+    }
+
+    .cta-section h2 {
+        font-size: 1.8rem;
+    }
+
+    .cta-section p {
+        font-size: 1rem;
+    }
+
+    .services-section {
+        padding: 1.5rem 1rem;
+    }
+
+    .services-section h3 {
+        font-size: 1.5rem;
+    }
+
+    .services-list {
+        grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+        gap: 0.75rem;
+    }
+
+    .services-list li {
+        padding: 0.75rem;
+        font-size: 0.9rem;
+    }
+}
+
+/* ========================================
+   RESPONSIVE DESIGN - MOBILE
+   ======================================== */
+
+@media (max-width: 480px) {
+    .letterhead-right h1 {
+        font-size: 1rem;
+        letter-spacing: 0.03em;
+    }
+
+    .contact-info {
+        font-size: 0.85rem;
+        line-height: 1.4;
+    }
+
+    .logo {
+        width: 150px;
+        height: 150px;
+    }
+
+    .bubble-image h2 {
+        font-size: 1.3rem;
+    }
+
+    .moved-title {
+        font-size: 1.5rem;
+        margin-bottom: 1rem;
+    }
+
+    .moved-section {
+        padding: 0.5rem;
+        margin: 0.5rem 0;
+    }
+
+    .moved-graphic {
+        max-width: 100%;
+        border-radius: 10px;
+    }
+
+    .address-box {
+        font-size: 0.85rem;
+        padding: 1rem;
+    }
+
+    .feature-item {
+        gap: 0.5rem;
+        padding: 0.5rem;
+    }
+
+    .feature-icon {
+        width: 1.5rem;
+        height: 1.5rem;
+        font-size: 0.8rem;
+    }
+
+    .feature-text {
+        font-size: 0.85rem;
+    }
+
+    .cta-section {
+        padding: 1.5rem 1rem;
+        margin: 1rem 0;
+    }
+
+    .cta-section h2 {
+        font-size: 1.3rem;
+    }
+
+    .cta-section p {
+        font-size: 0.9rem;
+        margin-bottom: 1rem;
+    }
+
+    .cta-button {
+        padding: 0.75rem 1.5rem;
+        font-size: 0.95rem;
+    }
+
+    .services-section h3 {
+        font-size: 1.3rem;
+        margin-bottom: 1rem;
+    }
+
+    .services-list {
+        grid-template-columns: 1fr;
+        gap: 0.5rem;
+    }
+
+    .services-list li {
+        padding: 0.6rem;
+        font-size: 0.85rem;
+    }
+
+    .container {
+        padding: 0 0.5rem;
+    }
+}
+
+/* ========================================
+   PRINT STYLES
+   ======================================== */
+
+@media print {
+    body {
+        background: white;
+    }
+
+    .cta-section,
+    .services-section {
+        page-break-inside: avoid;
+    }
+
+    .letterhead {
+        border-bottom-width: 2px;
+    }
+}
